@@ -1,0 +1,4 @@
+[component]
+name="SigmaOS-firewall"
+tier=1
+language="rust"
