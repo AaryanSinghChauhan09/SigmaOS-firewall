@@ -1,6 +1,6 @@
 ---
 name: sigmaos-firewall-maintenance
-description: Maintain SigmaOS-firewall (system): Maintain SigmaOS-firewall implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-firewall (system): Maintain SigmaOS-firewall implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-firewall Maintenance & Parity Skill
