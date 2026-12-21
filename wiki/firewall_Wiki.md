@@ -1,6 +1,6 @@
 # SigmaOS-firewall Component Wiki
 
-SigmaOS SigmaOS-firewall component
+ufw/nftables rule validator and safe-default policy generator for SigmaOS
 
 ## Overview
 
