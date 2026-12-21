@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS-firewall — SigmaOS component
+- **Description:** ufw/nftables rule validator and safe-default policy generator for SigmaOS
 - **Category / Domain:** `system` (Security, Sandboxing & Identity)
 - **Primary Language:** `Rust` · **Source Files:** 1 (55 non-empty LOC) · **Dedicated Test Files:** 0
 - **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Yes
