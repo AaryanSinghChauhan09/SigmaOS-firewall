@@ -25,12 +25,12 @@ Use this skill whenever modifying `SigmaOS-firewall` code, tests, manifests, or 
 
 ## 2. Current Status
 
-- **Working State:** Implemented — see STATUS.md
-- **Maturity:** See STATUS.md
+- **Working State:** Alpha — partial implementation, not yet feature-complete
+- **Maturity:** Alpha
 - **Test Evidence:** 1 cargo #[test] cases; see STATUS.md for verification evidence
 - **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
 - **CI Workflows:** see .github/workflows/
-- **Git State:** `main` @ 76f9db6; uncommitted changes present
+- **Git State:** `main` @ 243b9c1
 
 ## 3. Rules & Guidelines
 
