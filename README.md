@@ -5,6 +5,16 @@
 - **Implementation:** Rust crate — 1 source file(s), ~107 non-empty LOC
 - **Tests:** `tests/` present
 
+## CLI
+
+```
+usage: sigmaos-firewall <command> [args]
+commands:
+default-policy                  emit default-deny inbound nftables ruleset
+validate-port <port[/proto]>    validate TCP/UDP port specification
+ufw-cmd <allow|deny> <port>     print ufw rule command
+```
+
 ## Build & Test
 
 ```sh
