@@ -8,7 +8,7 @@ SigmaOS-firewall is a SigmaOS component. **Language:** rust · **Tier:** 1
 
 **Provides:** (none declared)
 
-**Depends on:** `SigmaOS-system`
+**Depends on:** (none)
 
 **License:** GPL-3.0-or-later · **Maturity:** Implemented
 

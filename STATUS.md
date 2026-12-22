@@ -12,7 +12,7 @@
 ## 2. Connections
 
 - **Provides:** None declared
-- **Depends On:** SigmaOS-system
+- **Depends On:** None declared
 
 ## 3. AI Agent Rules & Competitor Parity
 
