@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 2 source file(s), ~150 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Alpha
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: add Build & Test section to AGENTS.md (2026-12-23)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** docs: regenerate README from component state (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 
@@ -21,7 +21,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
-- **Depends on:** —
+- **Depends on:** SigmaOS-system
 
 ## What's next
 
