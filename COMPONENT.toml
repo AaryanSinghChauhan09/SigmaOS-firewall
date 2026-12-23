@@ -1,6 +1,7 @@
 [component]
 name="SigmaOS-firewall"
 description = "ufw/nftables rule validator and safe-default policy generator for SigmaOS"
+license = "GPL-3.0-or-later"
 tier=1
 language="rust"
 
