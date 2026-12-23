@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 2 source file(s), ~150 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Alpha
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore: declare GPL-3.0-or-later license in manifest (2026-12-23)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** fix: remove stale depends_on drift (wire --apply); sync doc surfaces (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 
