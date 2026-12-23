@@ -4,7 +4,6 @@
 - **Language:** rust · **Maturity:** Alpha
 - **Implementation:** Rust crate — 1 source file(s), ~107 non-empty LOC
 - **Tests:** `tests/` present
-- **Depends on:** `SigmaOS-system`
 
 ## CLI
 
@@ -60,6 +59,3 @@ rather than hand-editing._
 - [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
 
-## Depends on
-
-- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — declared dependency

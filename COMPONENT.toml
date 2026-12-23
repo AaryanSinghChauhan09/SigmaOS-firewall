@@ -7,7 +7,7 @@ language="rust"
 
 [contract]
 provides = []
-depends_on = ["SigmaOS-system"]
+depends_on = []
 
 [maturity]
 status = "Alpha"
