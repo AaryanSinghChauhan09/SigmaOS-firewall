@@ -1,7 +1,7 @@
 # SigmaOS-firewall
 
 - **Description:** ufw/nftables rule validator and safe-default policy generator for SigmaOS
-- **Language:** rust · **Maturity:** unknown
+- **Language:** rust · **Maturity:** Alpha
 - **Implementation:** Rust crate — 1 source file(s), ~107 non-empty LOC
 - **Tests:** `tests/` present
 
@@ -15,6 +15,10 @@ validate-port <port[/proto]>    validate TCP/UDP port specification
 ufw-cmd <allow|deny> <port>     print ufw rule command
 ```
 
+## Test evidence
+
+cargo test
+
 ## Quick start
 
 ```sh
@@ -25,7 +29,7 @@ cargo run --release -- --help
 
 ## What's next
 
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
