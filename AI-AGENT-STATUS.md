@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-firewall
-- **Description:** ufw/nftables rule validator and safe-default policy generator for SigmaOS
-- **Implementation:** Rust — 2 source file(s), ~150 LOC + 1 shell script(s), ~78 LOC
-- **Language:** rust · **Maturity:** Alpha
+- **Description:** Reusable firewall rule, chain, NAT, and connection-tracking policy models compiled to nftables; no host rules applied
+- **Implementation:** Rust — 4 source file(s), ~648 LOC + 1 shell script(s), ~78 LOC
+- **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** fix: remove stale depends_on drift (wire --apply); sync doc surfaces (2026-12-23)
+- **Last commit:** skills: add Kali Linux benchmarks to parity skill (2026-12-24)
 - **Working tree:** clean
 
 ## Connection status
@@ -25,8 +25,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Alpha`
-- **Test evidence:** cargo test
+- **Declared maturity:** `Beta`
+- **Test evidence:** cargo test: 5 model AAA tests (default policy, match compilation, NAT chains, invalid input, serde round-trip) + 1 CLI test; clippy/fmt clean
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
