@@ -25,13 +25,12 @@ Use this skill whenever modifying `SigmaOS-firewall` code, tests, manifests, or 
 
 ## 2. Current Status
 
-- **Working State:** Alpha — partial implementation, not yet feature-complete
-- **Maturity:** Alpha
-- **Test Evidence:** 1 cargo #[test] cases; see STATUS.md for verification evidence
-- **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
+- **Working State:** Implemented — nftables/iptables model + CLI present
+- **Maturity:** Beta
+- **Test Evidence:** 5 model AAA tests + 1 CLI test; fmt/clippy clean
+- **Next Milestone:** see STATUS.md §1 and wiki REMAINING_WORK.md backlog
 - **CI Workflows:** see .github/workflows/
-- **Git State:** `main` @ 243b9c1
-
+- **Git State:** `main` clean, pushed
 ## 3. Rules & Guidelines
 
 ### 3.1 Non-Negotiable Directives (all SigmaOS repos)
