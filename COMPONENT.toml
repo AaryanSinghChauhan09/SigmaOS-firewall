@@ -1,6 +1,6 @@
 [component]
 name="SigmaOS-firewall"
-description = "ufw/nftables rule validator and safe-default policy generator for SigmaOS"
+description = "Reusable firewall rule, chain, NAT, and connection-tracking policy models compiled to nftables; no host rules applied"
 license = "GPL-3.0-or-later"
 tier=1
 language="rust"
@@ -10,5 +10,5 @@ provides = []
 depends_on = []
 
 [maturity]
-status = "Alpha"
-test_evidence = "cargo test"
+status = "Beta"
+test_evidence = "cargo test: 5 model AAA tests (default policy, match compilation, NAT chains, invalid input, serde round-trip) + 1 CLI test; clippy/fmt clean"
