@@ -1,8 +1,8 @@
 # SigmaOS-firewall
 
-- **Description:** ufw/nftables rule validator and safe-default policy generator for SigmaOS
-- **Language:** rust · **Maturity:** Alpha
-- **Implementation:** Rust crate — 1 source file(s), ~107 non-empty LOC
+- **Description:** Reusable firewall rule, chain, NAT, and connection-tracking policy models compiled to nftables; no host rules applied
+- **Language:** rust · **Maturity:** Beta
+- **Implementation:** Rust crate — 2 source file(s), ~483 non-empty LOC
 - **Tests:** `tests/` present
 
 ## CLI
@@ -17,7 +17,7 @@ ufw-cmd <allow|deny> <port>     print ufw rule command
 
 ## Test evidence
 
-cargo test
+cargo test: 5 model AAA tests (default policy, match compilation, NAT chains, invalid input, serde round-trip) + 1 CLI test; clippy/fmt clean
 
 ## Quick start
 
@@ -58,4 +58,3 @@ rather than hand-editing._
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
 - [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
-
