@@ -1,15 +1,22 @@
-# SigmaOS-firewall Wiki
+# SigmaOS-firewall
 
-Welcome to the SigmaOS-firewall documentation.
+Reusable firewall rule, chain, NAT, and connection-tracking policy models compiled to nftables; no host rules applied
 
-ufw/nftables rule validator and safe-default policy generator for SigmaOS.
+## Overview
+
+`SigmaOS-firewall` — Reusable firewall rule, chain, NAT, and connection-tracking policy models compiled to nftables; no host rules applied. It follows the fleet-wide
+engineering principles: single responsibility, fail-fast errors, secure
+defaults, AAA-tested code, and SigmaOS identity only.
+
+## Component Contract
+
+See `COMPONENT.toml` for the machine-readable contract (`provides`,
+`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
 
 ## Pages
 
-- [firewall_Wiki](firewall_Wiki.md)
+- [SIGMAOS-FIREWALL_Wiki](SIGMAOS-FIREWALL_Wiki.md) — component details and verification
 
-## Quick links
+## See Also
 
-- [README](../README.md) — quick-start and usage
-- [COMPONENT.toml](../COMPONENT.toml) — SigmaOS component metadata
-- [STATUS.md](../STATUS.md) — component status and agent notes
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
