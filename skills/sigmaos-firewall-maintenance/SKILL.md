@@ -25,13 +25,12 @@ Use this skill whenever modifying `SigmaOS-firewall` code, tests, manifests, or 
 
 ## 2. Current Status
 
-- **Working State:** Alpha — partial implementation, not yet feature-complete
-- **Maturity:** Alpha
-- **Test Evidence:** 1 cargo #[test] cases; see STATUS.md for verification evidence
-- **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
+- **Working State:** Implemented — nftables/iptables model + CLI present
+- **Maturity:** Beta
+- **Test Evidence:** 5 model AAA tests + 1 CLI test; fmt/clippy clean
+- **Next Milestone:** see STATUS.md §1 and wiki REMAINING_WORK.md backlog
 - **CI Workflows:** see .github/workflows/
-- **Git State:** `main` @ 243b9c1
-
+- **Git State:** `main` clean, pushed
 ## 3. Rules & Guidelines
 
 ### 3.1 Non-Negotiable Directives (all SigmaOS repos)
@@ -45,7 +44,14 @@ Use this skill whenever modifying `SigmaOS-firewall` code, tests, manifests, or 
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
+- **Fail-Closed Defaults:** Default inbound firewalling to deny, sanitize all DNS/Netplan/DHCP/VPN inputs, and enforce `0600` on key/credential files.
+- **Protocol & Socket Hygiene:** Validate hostnames, ports, CIDRs, and routes before applying; support `--dry-run` and `--json` diagnostics.
+- **Least Privilege:** Drop unnecessary capabilities and avoid leaking tokens or secrets in logs.
+
+### SigmaOS & Debian Engineering Principles
+- **Architecture & Design:** SOLID (SRP, OCP, LSP, ISP, DIP), GRASP, Separation of Mechanism & Policy, Law of Demeter, CQS/CQRS, Composition over Inheritance, Gall's Law, Power of Ten, Deutsch Limit, and Rule of Three.
+- **Code Quality & Safety:** `#![forbid(unsafe_code)]`, `#![deny(clippy::all)]`, DRY/KISS/YAGNI, Boy Scout Rule, Zero-Copy where practical, Fail-Fast errors, Secure Defaults, and SigmaOS-only identity (`GPL-3.0-or-later`).
+- **Testing & CI/CD:** Deterministic unit + `tests/` CLI integration tests following Arrange-Act-Assert (AAA) and FIRST, including failure-path tests.
 
 
 ### 3.3 Build & Test Commands
