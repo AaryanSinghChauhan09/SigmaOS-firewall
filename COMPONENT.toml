@@ -6,7 +6,7 @@ tier=1
 language="rust"
 
 [contract]
-provides = []
+provides = ["nftables-policy", "firewall-rules", "nat-chains", "connection-tracking", "firewall-model"]
 depends_on = []
 
 [maturity]
