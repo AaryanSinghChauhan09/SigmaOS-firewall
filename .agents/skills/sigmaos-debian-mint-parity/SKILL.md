@@ -11,7 +11,7 @@ Apply this skill when aligning `SigmaOS-firewall` (`Security, Sandboxing & Ident
 
 - **Debian Benchmark:** Debian Hardening (`-fPIE`, `_FORTIFY_SOURCE=3`, AppArmor/Landlock) and Tails/Parrot ephemeral `/run` live hardening
 - **Linux Mint Benchmark:** Fedora SELinux enforcing, Kali forensic/audit isolation (`kali-tweaks`, non-root capture), Qubes `qrexec`, and Mint `ufw` defaults
-- **Contract:** `provides`: none · `depends_on`: none
+- **Contract:** `provides`: `nftables-policy`, `firewall-rules`, `nat-chains`, `connection-tracking`, `firewall-model` · `depends_on`: none
 
 ## 2. Debian-Derived Engineering Practices
 
@@ -38,6 +38,7 @@ Apply this skill when aligning `SigmaOS-firewall` (`Security, Sandboxing & Ident
 - **`dpkg-trigger` deferred hook batching:** coalesce repeated post-install updates (icon caches, MIME DB, initramfs, ldconfig) into idempotent triggers rather than running N times per transaction.
 - **`apt-pinning` & `needrestart` upgrade safety:** honor explicit suite/pocket priorities (`trixie` vs `trixie-sigmaos`) and signal reboot-required / service-restart state atomically after upgrades.
 - **`debsums` & `dpkg-statoverride` integrity:** verify installed file checksums and preserve explicit admin permission overrides across upgrades.
+- **`DEBIAN-GAPS.md` & `verify-deb-policy.sh` gap tracking:** maintain `DEBIAN-GAPS.md` (via `SigmaOS/scripts/generate_debian_gaps_md.py`) and verify built `.deb` packages against `SigmaOS-pkgs-deb/tests/verify-deb-policy.sh` (control fields, DEP-5 `copyright`, compressed changelogs/manpages, and `DEBIAN/conffiles`).
 
 ## 3. Packaging, FHS & Identity Rules
 
